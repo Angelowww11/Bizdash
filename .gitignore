@@ -1,0 +1,17 @@
+# Local environment files
+.env
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary exports
+*.zip
+*.sql.bak
+
+# Runtime session files are created by PHP while the website is running.
+storage/sessions/*
+!storage/sessions/.gitkeep
+
